@@ -42,6 +42,12 @@ Esses números precisam ser conferidos na reprodução antes de serem citados em
 
 O dashboard em Power BI está na pasta `powerbi/`, com as telas exportadas em `imagens/`.
 
+## Código
+
+O script usado no relatório do Projeto Integrador II está em `src/script_integrador_II_censo.R`, na versão original, sem alterações. Ele usa R com os pacotes dplyr, psych, ggplot2 e readxl.
+
+Para executar, é preciso antes criar o objeto `Microdados_INEP_2019_2020_2021` com a base consolidada dos três anos. Como o script foi escrito como anotação de trabalho, pode haver ajustes necessários para rodar do início ao fim, por exemplo a tabela `resumo_dados`, que é usada antes de ser criada. Esses ajustes ainda não foram feitos.
+
 ## Como reproduzir
 
 ```bash
@@ -58,7 +64,7 @@ jupyter notebook notebooks/
 ├── requirements.txt
 ├── data/          microdados brutos (não versionados)
 ├── notebooks/     análise exploratória e consolidação
-├── src/           funções reutilizáveis
+├── src/           script R original do Projeto Integrador II e funções reutilizáveis
 ├── powerbi/       arquivo .pbix do dashboard
 └── imagens/       telas do dashboard e gráficos
 ```
